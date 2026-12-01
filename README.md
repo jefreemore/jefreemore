@@ -66,6 +66,9 @@
           <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer">
             <img alt="PostgreSQL" title="PostgreSQL" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
           </a>
+          <a href="https://www.rust-lang.org/" target="_blank" rel="noreferrer">
+            <img alt="Rust" title="Rust Language" width="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-plain.svg" />
+          </a>
         </p>
         <p>Breve conhecimento:</p>
         <p>
